@@ -1,4 +1,4 @@
-# TimelineObject
+# Description
 
 A Timeline Object is an object that can be placed in a level data. You can create an Timeline Object by simply having a class inheriting it. 
 
