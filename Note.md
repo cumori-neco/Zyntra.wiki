@@ -7,11 +7,11 @@ A Note is an Timeline Object that can be interacted by the player. It can contai
 `public double TimeTillProceed` - Time left until being proceed, counted in milliseconds.
 
 # Functions
-`public virtual void UpdateRemainTime` - Update `TimeTillProceed` to the correct value according to time.
+`public virtual void UpdateRemainTime(double currentTime)` - Update `TimeTillProceed` to the correct value according to time.
 
-`public virtual void Hit` - Hit the Note.
+`public virtual void Hit()` - Hit the Note.
 
-`public virtual void Miss` - Execute actions when the Note is missed.
+`public virtual void Miss()` - Execute actions when the Note is missed.
 
 # Usage
 `Note(double desiredTime)` - Place a Note on the `desiredTime`.
